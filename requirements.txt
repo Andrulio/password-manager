@@ -1,0 +1,4 @@
+# Password Manager Dependencies
+# Єдина зовнішня залежність - для безпечного шифрування
+
+cryptography>=41.0.0
